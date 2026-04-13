@@ -1,0 +1,1 @@
+Bull AI Information tab now shows all linked inseminations by default and includes a year dropdown filter. Conception analytics remain on calendar year; non-conception summaries remain on financial year.
